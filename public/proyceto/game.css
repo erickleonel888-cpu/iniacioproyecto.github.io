@@ -1,0 +1,79 @@
+:root {
+  --bg:#f7f7f7;
+  --ground:#222;
+  --text:#111;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: url("img/fo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh;
+  padding: 24px;
+}
+
+.game-wrap {
+  width: 920px;
+  position: relative;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+canvas {
+  display: block;
+  background: linear-gradient(180deg,#fff,#e6eef7);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.45);
+}
+.overlay.hidden {
+  display: none;
+}
+.overlay .box {
+  background: #fff;
+  padding: 24px 28px;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 300px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.controls {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #fff9f9;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 0;
+  background: #0b84ff;
+  color: #fff;
+  font-weight: 700;
+}

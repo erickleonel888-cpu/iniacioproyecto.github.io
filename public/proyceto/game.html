@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RunnerJS</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <div class="game-wrap">
+    <header class="hud">
+      <div class="left">
+        <span id="score">Puntuación: 0</span>
+        <span id="level">Nivel: 1</span>
+      </div>
+      <div class="right">
+        <span id="highscore">Mejor: 0</span>
+      </div>
+    </header>
+
+    <canvas id="gameCanvas" width="900" height="250"></canvas>
+
+    <div id="overlay" class="overlay hidden">
+      <div class="box">
+        <h1 id="overlay-title">Game Over</h1>
+        <p id="overlay-text">Puntuación: <span id="final-score">0</span></p>
+        <button id="btn-restart">Reiniciar</button>
+
+        <!-- Leaderboard -->
+        <h3>Record</h3>
+        <ul id="leaderboard"></ul>
+      </div>
+    </div>
+
+    <footer class="controls">
+      Presiona <strong>Espacio</strong> o <strong>flecha arriba</strong> para saltar
+    </footer>
+  </div>
+
+  <script src="api.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
